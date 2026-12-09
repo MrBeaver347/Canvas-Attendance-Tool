@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Canvas Attendance With Tags",
   "version": "1.2",
-  "description": "Automates taking attendance in Canvas LTI by uploading a Zoom CSV.",
+  "description": "Marks Canvas Roll Call attendance from a Zoom or name/status CSV, optionally marks the rest absent, and badges present students.",
   "permissions": [
     "activeTab",
     "scripting"
