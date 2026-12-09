@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Canvas Attendance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Canvas Attendance</h2>
+    <p class="desc">
+      <strong>Supported Formats:</strong><br>
+      1. Zoom Meeting Report CSV<br>
+      2. Simple CSV: <em>Name, Status</em>
+    </p>
+    <p class="note">Zoom files mark all listed users as <code>present</code>.</p>
+    
+    <input type="file" id="csvInput" accept=".csv" />
+
+    <label class="checkbox-label">
+      <input type="checkbox" id="markAbsent" checked />
+      Mark unlisted students absent
+    </label>
+
+    <label class="select-label" for="badgeSelect">Badge</label>
+    <select id="badgeSelect">
+      <option value="">No badge</option>
+      <option value="Email / EE">Email / EE</option>
+      <option value="Excused Absence">Excused Absence</option>
+      <option value="In-Person">In-Person</option>
+      <option value="Office Hours">Office Hours</option>
+      <option value="Parent Square">Parent Square</option>
+      <option value="Study Hall">Study Hall</option>
+      <option value="Submission">Submission</option>
+      <option value="Text">Text</option>
+      <option value="V2V">V2V</option>
+      <option value="Zoom 1:1">Zoom 1:1</option>
+    </select>
+
+    <button id="fillBtn" disabled>Take Attendance</button>
+    
+    <div id="status" class="status">Waiting for file...</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

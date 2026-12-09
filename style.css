@@ -1,0 +1,97 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: 300px;
+  padding: 10px;
+  background-color: #f4f5f7;
+}
+
+.container {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+  margin-top: 0;
+  color: #2d3b45;
+  font-size: 18px;
+}
+
+.desc {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.note {
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 15px;
+  background: #eee;
+  padding: 5px;
+  border-radius: 4px;
+}
+
+input[type="file"] {
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+  margin: 0;
+  cursor: pointer;
+}
+
+.select-label {
+  display: block;
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+select {
+  width: 100%;
+  padding: 5px;
+  font-size: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #008EE2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background-color: #0076bd;
+}
+
+.status {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #333;
+  text-align: center;
+}
