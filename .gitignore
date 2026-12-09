@@ -1,2 +1,25 @@
+# Editor and Claude Code settings
 .claude/
 .vscode/
+.idea/
+
+# Windows / macOS system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Office / OneDrive temporary files
+~$*
+*.tmp
+
+# Packaged extension builds and signing keys (never commit a .pem)
+*.zip
+*.crx
+*.pem
+
+# Attendance CSVs contain student names
+*.csv
+
+# Logs and dependencies
+*.log
+node_modules/
